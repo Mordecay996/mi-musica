@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor Musica</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Menu -->
+    <nav>
+        <h1>Mi Musica</h1>
+            <button id="btnTodas">Todas</button>
+            <button id="btnPop">Pop</button>
+            <button id="btnRock">Rock</button>
+        <button id="btnHistorial">Historial</button>
+    </nav>
+
+    <!-- Contenido -->
+     <main>
+        <h2>Todas las canciones</h2>
+        <ul id="lista">
+            
+        </ul>
+     </main>
+
+     <!-- Reproductor -->
+
+    <footer>
+<footer>
+  <p id="titulo">Canción 1</p>
+
+  <div class="centro">
+    <div class="controles">
+      <button id="btnAnterior">⏮</button>
+      <button id="btnPlay">▶</button>
+      <button id="btnSiguiente">⏭</button>
+    </div>
+    <div class="progreso">
+      <span id="tiempo">0:00</span>
+      <input type="range" id="barra" min="0" value="0">
+      <span id="duracion">0:00</span>
+    </div>
+  </div>
+</footer>
+
+<audio id="audio" src="musica/cancion1.mp3"></audio>
+<script src="app.js"></script>
+    
+</body>
+</html>
